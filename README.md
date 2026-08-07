@@ -4,7 +4,7 @@ Transform [Backloggd.com](https://backloggd.com/) into a massive, live-updating 
 
 Built with a highly polished, premium design aesthetic, it integrates seamlessly into the native Backloggd UI on both **Desktop** and **Mobile** browsers.
 
-<img width="1323" height="1254" alt="(2072) •  07 August 2026, 05 16 AM" src="https://github.com/user-attachments/assets/e34e50d6-8bef-4930-a39c-6073123703a7" />
+<img width="661" height="627" alt="(2072) •  07 August 2026, 05 16 AM" src="https://github.com/user-attachments/assets/e34e50d6-8bef-4930-a39c-6073123703a7" />
 ---
 
 ## ✨ Key Features
@@ -24,7 +24,7 @@ Built with a highly polished, premium design aesthetic, it integrates seamlessly
 
 The Ultimate Gaming Hub isn't just a desktop script—it was built from the ground up to be fully responsive. Whether you are browsing on a 4K monitor or on your phone in bed, the premium UI panels, floating corner docks, and dynamic sidebars adapt perfectly to your screen.
 
-<img width="800" height="1777" alt="Backloggd-gif-converter" src="https://github.com/user-attachments/assets/dca64230-b766-4480-aac4-dd130c4e2334" />
+<img width="400" height="888" alt="Backloggd-gif-converter" src="https://github.com/user-attachments/assets/dca64230-b766-4480-aac4-dd130c4e2334" />
 
 ---
 
